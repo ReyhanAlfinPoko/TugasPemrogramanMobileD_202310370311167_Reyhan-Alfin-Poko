@@ -1,0 +1,15 @@
+// ANDROID: Add these inside android/app/src/main/AndroidManifest.xml, in <manifest> -> <application> siblings:
+//
+// <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+// <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+//
+// And if targeting Android 12+ you may also need:
+// <queries>
+//     <intent>
+//         <action android:name="android.location.GPS_ENABLED_CHANGE"/>
+//     </intent>
+// </queries>
+//
+// iOS: In ios/Runner/Info.plist add:
+// <key>NSLocationWhenInUseUsageDescription</key>
+// <string>We use your location to show nearby theaters.</string>
